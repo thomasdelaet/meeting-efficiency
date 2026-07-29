@@ -31,7 +31,7 @@ If a change in this repo doesn't move one of those four needles, it doesn't belo
 ```
 .
 ├── README.md                  ← you are here
-├── CLAUDE.md                  ← guidance for Claude Code contributors
+├── AGENTS.md                  ← guidance for AI coding agents (CLAUDE.md symlinks here)
 ├── CONTRIBUTING.md            ← how humans contribute
 ├── guidelines/                ← the playbook, organized by topic
 ├── templates/                 ← drop-in agendas, decision logs, 1-1s, …
